@@ -23,7 +23,7 @@ Monolito modular + API + BFF. Un solo despliegue, dividido por dominios dentro. 
 
 | | |
 |---|---|
-| **Stack** | FastAPI o NestJS modular. Next.js. JWT de vida corta con refresco. |
+| **Stack** | FastAPI modular (núcleo de Ninja Tech, decisión T-11 del 19 dic 2026). Next.js. JWT de vida corta con refresco. |
 | **Base de datos** | PostgreSQL con seguridad a nivel de fila. |
 
 Detalle completo del tipo C:
